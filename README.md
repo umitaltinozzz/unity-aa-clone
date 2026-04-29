@@ -1,35 +1,37 @@
 # Unity AA Clone
 
-![Status](https://img.shields.io/badge/status-portfolio%20archive-blue)
-![Project](https://img.shields.io/badge/type-coursework%20project-informational)
-![Stack](https://img.shields.io/badge/stack-Unity%20%7C%20C#%20%7C%202D Game-333333)
-![License](https://img.shields.io/badge/license-MIT-green)
+![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![Game](https://img.shields.io/badge/2D_Game-FF6F00?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
-Unity clone of the AA-style timing game, built to practice 2D gameplay scripts, prefabs, animations, and scene setup.
+A Unity prototype inspired by the AA timing game. The project focuses on rotating target mechanics, spawning, collision timing, basic animation states, and scene-based 2D gameplay.
 
-## Project Status
+## What It Does
 
-Extracted from archive and cleaned for portfolio publishing.
-
-## Features
-
-- Rotating target gameplay scripts
-- Spawner and game manager logic
-- Unity prefabs and animations
-- Scene-based 2D prototype
+- Implements rotating circle gameplay
+- Uses C# scripts for game manager, spawner, and object behavior
+- Includes Unity prefabs, animations, and scene configuration
+- Demonstrates a small 2D arcade game loop
 
 ## Tech Stack
 
-Unity, C#, 2D Game
+- Unity
+- C#
+- 2D physics/gameplay
+- Unity prefabs and animation controllers
 
-## Local Setup
+## Running Locally
 
-Open with Unity Hub using the Unity version in `ProjectSettings/ProjectVersion.txt`.
+1. Open the repository folder with Unity Hub.
+2. Use the Unity version listed in `ProjectSettings/ProjectVersion.txt`.
+3. Open the sample scene.
+4. Press Play in the Unity Editor.
 
 ## Repository Notes
 
-- Unity build output, Library, logs, obj, and user settings are excluded.
+Unity `Library`, build output, temporary files, logs, generated C# project files, and user settings are excluded.
 
 ## License
 
-Released under the MIT License.
+MIT License.
